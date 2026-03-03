@@ -1,0 +1,57 @@
+body {
+  background-color: silver;
+}
+h1 {
+  color: brown;
+}
+h2 {
+  color: navy;
+}
+p {
+  color: purple;
+}
+img {
+  border: 4px solid black;
+  display: block;
+  height: auto;
+  max-width: 100%;
+  }
+p, h1, h2 {
+  text-align: center;
+}
+table {
+  margin-left: auto;
+  margin-right: auto;
+  border-collapse: collapse;
+  }
+th {
+  text-align: center;
+  vertical-align: middle;
+  padding: 15px 30px;
+  color: darkgreen;
+  text-decoration: none;
+  font-weight: bold;
+}
+th a:hover {
+  color: brown;
+}
+th a:visited {
+  color: steelblue;
+}
+th a:active {
+  color: goldenrod;
+}
+.image-row {
+  display: flex;            
+  justify-content: center;
+  gap: 20px;    
+  flex-wrap: wrap; 
+  margin: 20px 0;
+}
+.image-row img {
+  display: block; 
+  margin: 0;                
+  flex: 0 0 auto;
+  max-width: 100%;
+  height: auto;
+  }
